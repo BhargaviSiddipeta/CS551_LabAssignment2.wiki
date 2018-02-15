@@ -36,11 +36,16 @@ The about tab displays all the different kinds of analysis served.
 The Home tab displays how many clients and projects TeamOne has in this business. Also total success ration in different kinds of analysis
 
 
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/home2.PNG)
+
+
+
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/home.PNG)
 
 
 
-![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/home2.PNG)
+
 
 
 The Register/Login allows a user to either register if not a member already or login 

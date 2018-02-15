@@ -8,7 +8,12 @@ When you visit the website it looks as follows
 
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/firstpage.PNG)
 
-On clicking the link, you will be asked to upload a pic 
+On clicking the link, you will be asked to upload a pic, here you can login with facebook,google,instagram as displayed
+
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/2018-02-14.png)
+
 
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/uploadpic2.PNG)
 

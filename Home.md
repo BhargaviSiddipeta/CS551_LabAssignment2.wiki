@@ -8,8 +8,15 @@ When you visit the website it looks as follows
 
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/firstpage.PNG)
 
+On clicking the link, you will be asked to upload a pic 
 
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/uploadpic2.PNG)
+
+
+The photo analysis is displayed on the screen as follows
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/photo%20analysis.PNG)
 
 
 It has several menu tabs as shown, each of which has its own functionality.

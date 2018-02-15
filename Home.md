@@ -38,6 +38,9 @@ The Register/Login allows a user to either register if not a member already or l
 
 
 
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/register_ogin.PNG)
+
+
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/login1.PNG)
 
 
@@ -49,8 +52,6 @@ The Register/Login allows a user to either register if not a member already or l
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/register2.PNG)
 
 
-
-![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/register_ogin.PNG)
 
 
 

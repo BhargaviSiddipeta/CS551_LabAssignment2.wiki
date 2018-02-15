@@ -1,3 +1,52 @@
 Welcome to the CS551_LabAssignment2 wiki!
 
-This application helps you have your sentiment analysis based on the picture you upload.If you are already a member you can login else you have an option to register to get things started!!!
+This application named TeamOne helps you have your sentiment analysis based on the picture you upload.If you are already a member you can login else you have an option to register to get things started!!!
+
+
+When you visit the website it looks as follows 
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/uploadpic2.PNG)
+
+
+It has several menu tabs as shown, each of which has its own functionality.
+
+
+The about tab displays all the different kinds of analysis served.
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/about.PNG)
+
+
+
+The Register/Login allows a user to either register if not a member already or login 
+
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/login1.PNG)
+
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/register1.PNG)
+
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/register2.PNG)
+
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/register_ogin.PNG)
+
+
+
+Contact tab provides the details of the team members , mail id and business hours.
+
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/contact1.PNG)
+
+
+
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment2/blob/master/Documentation/contact2.PNG)
+
+
